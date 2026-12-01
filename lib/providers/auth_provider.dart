@@ -34,8 +34,12 @@ class AuthProvider extends ChangeNotifier {
         try {
           final json = await _api.get('/api/auth/me');
           _company = Company.fromJson((json as Map).cast<String, dynamic>());
+        } on ApiException catch (e) {
+          if (e.statusCode == 401) {
+            await _clearLocal();
+          }
         } catch (_) {
-          await _clearLocal();
+          // Mantieni il token salvato in caso di errore di rete temporaneo
         }
       }
     } finally {
