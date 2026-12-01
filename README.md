@@ -3,6 +3,7 @@
 Applicazione mobile **Flutter (Android)** per la gestione di una bacheca di annunci di lavoro (progetto MVP per il corso *Enterprise Mobile Application Development*, Università degli Studi di Salerno).
 
 - **Back-end (FastAPI + SQLite):** [`kappino/emad-job-board-backend`](https://github.com/kappino/emad-job-board-backend)
+- **Documentazione di progetto:** [Requirements Analysis Document (RAD)](https://github.com/kappino/emad-job-board-backend/blob/main/docs/RAD.md) · [System Design Document (SDD)](https://github.com/kappino/emad-job-board-backend/blob/main/docs/SDD.md)
 
 ---
 
